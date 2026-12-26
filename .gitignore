@@ -1,0 +1,17 @@
+# Build
+/build/
+
+# OS / editor
+.DS_Store
+**/.DS_Store
+*.swp
+*~
+
+# Local IDE
+.idea/
+.vscode/
+.cursor/
+
+# Clang/Make dep files (if enabled later)
+*.d
+*.o
