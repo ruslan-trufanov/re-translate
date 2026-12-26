@@ -2,7 +2,7 @@
 
 An offline, stylus-first word translator integrated into the native reMarkable 2 reader.
 
-**Status:** Stage 01 — firmware/architecture feasibility ready for review. Docs only; no tablet modifications, executable extension, or hardware tests have been performed.
+**Status:** Stage 02 — offline dictionary core ready for review. Desktop C++ lookup + synthetic fixtures; no tablet modifications.
 
 ## Product
 
@@ -17,8 +17,8 @@ An offline, stylus-first word translator integrated into the native reMarkable 2
 ## Start here
 
 1. Read [the roadmap](docs/ROADMAP.md), [the product specification](docs/PRODUCT.md) and [agent instructions](AGENTS.md).
-2. Review [Task 01](tasks/01-feasibility.md) feasibility docs before implementation work.
-3. Work through the roadmap one task and one review at a time.
+2. Work through the roadmap one task and one review at a time ([Task 02](tasks/02-offline-dictionary.md) = offline dictionary core).
+3. Dictionary desktop build/test: see [docs/dictionary-core.md](docs/dictionary-core.md) (`make test`).
 
 The original broad project prompt is preserved in [docs/INITIAL_PROMPT.md](docs/INITIAL_PROMPT.md) as historical context. The roadmap and current task supersede it for execution.
 

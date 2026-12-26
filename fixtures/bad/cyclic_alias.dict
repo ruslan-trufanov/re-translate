@@ -1,0 +1,5 @@
+@meta attribution=cyclic-alias
+@pair en-ru
+entry	run	бежать
+alias	a	b
+alias	b	a

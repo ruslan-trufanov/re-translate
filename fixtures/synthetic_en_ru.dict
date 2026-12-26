@@ -1,0 +1,22 @@
+# Synthetic EN↔RU pack for Task 02 — not FreeDict, not for redistribution as real data.
+@meta attribution=synthetic-fixtures-v1
+
+@pair en-ru
+entry	hello	привет|здравствуйте|алло
+entry	world	мир
+entry	book	книга
+entry	run	бежать|бег
+entry	bank	банк|берег
+entry	remarkable	замечательный
+alias	running	run
+alias	runs	run
+# Conflicting alias: exact entry "bank" must win over this alias.
+alias	bank	run
+
+@pair ru-en
+entry	привет	hello|hi
+entry	мир	world|peace
+entry	книга	book
+entry	бежать	run
+entry	ёлка	fir tree|Christmas tree
+alias	бежит	бежать

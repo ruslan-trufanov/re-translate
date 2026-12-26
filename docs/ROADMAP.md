@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | 00 | Project baseline | README, product scope, original prompt, UI concept and roadmap | User approves plan | Ready for review |
 | 01 | Firmware/architecture spike | Evidence-backed architecture, verified selection/toolbar hooks, target/toolchain matrix; explicit unanswered questions | No invented symbols; concrete device validation/rollback plan; no writes | Ready for review |
-| 02 | Offline dictionary core | CLI/demo with synthetic EN↔RU fixtures and tests; data format and normalized lookup | Offline exact lookup, inflections strategy, no-match, Unicode/punctuation; chosen runtime viable for ARM32 | Pending |
+| 02 | Offline dictionary core | CLI/demo with synthetic EN↔RU fixtures and tests; data format and normalized lookup | Offline exact lookup, inflections strategy, no-match, Unicode/punctuation; chosen runtime viable for ARM32 | Ready for review |
 | 03 | Real dictionary pack | Reproducible local EN↔RU dictionary importer or licensed prepared data, provenance and license manifest | Verified source licenses; sample coverage, deterministic rebuild, data-size and memory estimates | Pending |
 | 04 | Annotation repository | Standalone core with save/load/delete and two distinct repeated-word locations | Atomic persistence/recovery, stable identifiers, no duplication, restart tests; native documents unchanged | Pending |
 | 05 | Desktop UI + interaction | Minimal simulated page with Translate toolbar, preset menu and bottom panel | Real selection/dismiss/reopen behavior in harness, no network, no false hardware claims | Pending |
